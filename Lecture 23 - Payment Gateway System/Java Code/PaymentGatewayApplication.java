@@ -22,6 +22,7 @@ class PaymentRequest {
 // implementations (Strategy for actual
 // payment logic)
 //
+//
 // ----------------------------
 interface BankingSystem {
     boolean processPayment(double amount);
